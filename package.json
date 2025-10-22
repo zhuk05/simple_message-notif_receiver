@@ -1,0 +1,20 @@
+{
+  "name": "simple-message-notif-receiver",
+  "version": "1.0.0",
+  "description": "Real-time notifications and chat system with Vue3 and Pinia",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "pinia": "^2.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
+
